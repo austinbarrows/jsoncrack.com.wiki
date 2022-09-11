@@ -1,0 +1,1 @@
+JSON Crack is built with React using [Next.js](https://nextjs.org/).
