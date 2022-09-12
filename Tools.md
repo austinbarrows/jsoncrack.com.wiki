@@ -1,2 +1,2 @@
 JSON Crack is built with React using [Next.js](https://nextjs.org/). <br>
-[Zustand](https://github.com/pmndrs/zustand) is used for state management and [Monaco Editor for React](https://www.npmjs.com/package/@monaco-editor/react) is used for the JSON editor.
+[Zustand](https://github.com/pmndrs/zustand) is used for state management, [Monaco Editor for React](https://www.npmjs.com/package/@monaco-editor/react) for the JSON editor, and [Reaflow](https://github.com/reaviz/reaflow) for the JSON graph diagram.
