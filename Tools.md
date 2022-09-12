@@ -1,1 +1,2 @@
-JSON Crack is built with React using [Next.js](https://nextjs.org/). [Zustand](https://github.com/pmndrs/zustand) is used for state management and [Monaco Editor for React](https://www.npmjs.com/package/@monaco-editor/react) for editing the JSON input.
+JSON Crack is built with React using [Next.js](https://nextjs.org/). <br>
+[Zustand](https://github.com/pmndrs/zustand) is used for state management and [Monaco Editor for React](https://www.npmjs.com/package/@monaco-editor/react) for editing the JSON input.
